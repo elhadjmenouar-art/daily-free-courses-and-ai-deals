@@ -21,12 +21,16 @@ REPO_URL = "https://github.com/elhadjmenouar-art/daily-free-courses-and-ai-deals
 
 WEBSUB_HUB = "https://pubsubhubbub.appspot.com/"
 INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
-USER_AGENT = "HonestValueRadar-GrowthEngine/1.0 (+https://honestvalueradar.com)"
+USER_AGENT = "HonestValueRadar-GrowthEngine/1.1 (+https://honestvalueradar.com)"
 
 STATE_PATH = Path("data/state.json")
 DOCS_DIR = Path("docs")
 FEEDS_DIR = DOCS_DIR / "feeds"
 
+FOREIGN_TAG_RE = re.compile(
+    r"^\s*[\[\(]\s*(?:nuevo|nueva|gratis|gratuit|gratuita|gratuito|ücretsiz|bedava|offerta|sconto|rabatt|kostenlos|darmowy|promo|oferta|descuento)\s*[\]\)]\s*[:\-–—]?\s*",
+    re.IGNORECASE,
+)
 NON_ENGLISH_CHARS_RE = re.compile(r"[ğışçöüİĞŞÇÖÜłłąęśźżńŁĄĘŚŹŻŃñ¿¡]")
 NON_ENGLISH_WORDS = {
     "gratis", "gratuito", "gratuita", "descuento", "cupon", "cupón",
@@ -61,6 +65,16 @@ def clean_text(raw: str) -> str:
     text = re.sub(r"<[^>]+>", " ", text)
     text = re.sub(r"\s+", " ", text).strip()
     return text
+
+
+def sanitize_offer_title(title: str) -> str:
+    cleaned = clean_text(title)
+    while True:
+        updated = FOREIGN_TAG_RE.sub("", cleaned).strip()
+        if updated == cleaned:
+            break
+        cleaned = updated
+    return cleaned
 
 
 def esc(value: str) -> str:
@@ -109,7 +123,7 @@ def fetch_source_items() -> list[dict]:
         for child in elem:
             ctag = child.tag.split("}")[-1].lower()
             if ctag == "title" and child.text:
-                title = clean_text(child.text)
+                title = sanitize_offer_title(child.text)
             elif ctag == "link":
                 href = child.attrib.get("href", "").strip()
                 link = href if href else (child.text or "").strip()
@@ -222,12 +236,13 @@ def update_offer_pool(state: dict, raw_items: list[dict], now_utc: datetime) -> 
     now_iso = now_utc.isoformat()
     cutoff = now_utc - timedelta(days=10)
 
-    # Prune expired offers older than 10 days
+    # Prune expired offers older than 10 days and sanitize stored titles
     pruned_map = {}
     for url, entry in offers_map.items():
         try:
             added_dt = datetime.fromisoformat(entry.get("added_at", now_iso))
             if added_dt >= cutoff:
+                entry["title"] = sanitize_offer_title(entry.get("title", ""))
                 pruned_map[url] = entry
         except Exception:
             pass
@@ -247,9 +262,10 @@ def update_offer_pool(state: dict, raw_items: list[dict], now_utc: datetime) -> 
             continue
         if checked >= 25:
             break
-        if not is_strict_english(item["title"], item["description"]):
+        clean_title = sanitize_offer_title(item["title"])
+        if not is_strict_english(clean_title, item["description"]):
             continue
-        category, score = classify_and_score(item["title"], item["description"])
+        category, score = classify_and_score(clean_title, item["description"])
         if not category or score < 60:
             continue
 
@@ -258,7 +274,7 @@ def update_offer_pool(state: dict, raw_items: list[dict], now_utc: datetime) -> 
             continue
 
         offers_map[url] = {
-            "title": item["title"],
+            "title": clean_title,
             "url": url,
             "description": item["description"] or "Verified limited-time offer on HonestValueRadar.",
             "category": category,
@@ -305,6 +321,11 @@ def build_track1_readme(offers: list[dict], now_utc: datetime) -> None:
         f"> **Auto-updated English Radar** • Last verified: `{updated_str}` • Active deals: **{len(offers)}**",
         "",
         f"Browse the live web hub: **[Evergreen Deals Hub]({HUB_BASE_URL}/)** | Source: **[HonestValueRadar.com](https://{SITE_HOST}/)**",
+        "",
+        "### Topic Directories",
+        f"- **[100% Free Online Courses]({HUB_BASE_URL}/courses.html)** | **[Free Udemy Coupons]({HUB_BASE_URL}/free-udemy-courses.html)**",
+        f"- **[Limited-Time Free Games]({HUB_BASE_URL}/games.html)** | **[Free Steam & Epic Games]({HUB_BASE_URL}/free-steam-epic-games.html)**",
+        f"- **[AI & SaaS Deals]({HUB_BASE_URL}/ai-deals.html)** | **[Free AI Tools Directory]({HUB_BASE_URL}/free-ai-tools.html)**",
         "",
         "### Clean English RSS Feeds (Zero Non-English Noise)",
         f"- **All English Deals:** `{HUB_BASE_URL}/feeds/all-english.xml`",
@@ -398,7 +419,7 @@ def render_html_page(
     h1 {{ font-size: 1.65rem; margin: 0 0 8px; color: #f8fafc; }}
     .sub {{ color: #94a3b8; font-size: 0.95rem; margin: 0 0 14px; }}
     nav {{ display: flex; flex-wrap: wrap; gap: 8px; }}
-    nav a {{ text-decoration: none; color: #cbd5e1; background: #1e293b; padding: 7px 14px; border-radius: 8px; font-size: 0.9rem; font-weight: 600; }}
+    nav a {{ text-decoration: none; color: #cbd5e1; background: #1e293b; padding: 7px 13px; border-radius: 8px; font-size: 0.86rem; font-weight: 600; }}
     nav a.active, nav a:hover {{ background: #2563eb; color: #ffffff; }}
     .grid {{ display: grid; gap: 14px; }}
     .card {{ background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 16px 18px; }}
@@ -420,8 +441,11 @@ def render_html_page(
       <nav>
         {nav_link("index.html", "All Verified Deals", "all")}
         {nav_link("courses.html", "100% Free Courses", "courses")}
+        {nav_link("free-udemy-courses.html", "Free Udemy Coupons", "udemy")}
         {nav_link("games.html", "Free Games", "games")}
-        {nav_link("ai-deals.html", "AI & SaaS Deals", "ai")}
+        {nav_link("free-steam-epic-games.html", "Steam &amp; Epic Freebies", "steam_epic")}
+        {nav_link("ai-deals.html", "AI &amp; SaaS Deals", "ai")}
+        {nav_link("free-ai-tools.html", "Free AI Tools", "ai_tools")}
         <a href="https://{SITE_HOST}/" target="_blank" rel="noopener">Main Radar &nearr;</a>
       </nav>
     </header>
@@ -440,11 +464,23 @@ def render_html_page(
     (DOCS_DIR / filename).write_text(html_doc, encoding="utf-8")
 
 
+def filter_prioritized(items: list[dict], keywords: tuple[str, ...]) -> list[dict]:
+    matched = [
+        o for o in items
+        if any(k in f"{o['title']} {o['description']}".lower() for k in keywords)
+    ]
+    return matched if len(matched) >= 3 else items
+
+
 def build_track2_evergreen_hub(offers: list[dict], now_utc: datetime) -> None:
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
     courses = [o for o in offers if o["category"] == "courses"]
     games = [o for o in offers if o["category"] == "games"]
     ai_saas = [o for o in offers if o["category"] == "ai_saas"]
+
+    udemy_courses = filter_prioritized(courses, ("udemy", "coupon", "certificate", "certification"))
+    steam_epic_games = filter_prioritized(games, ("steam", "epic", "gog", "prime", "pc"))
+    ai_tools = filter_prioritized(ai_saas, ("ai", "gpt", "llm", "copilot", "claude", "gemini", "openai", "automation"))
 
     render_html_page(
         "index.html",
@@ -463,6 +499,14 @@ def build_track2_evergreen_hub(offers: list[dict], now_utc: datetime) -> None:
         now_utc
     )
     render_html_page(
+        "free-udemy-courses.html",
+        "100% Free Udemy Courses & Verified Coupons Today",
+        "Claim active 100% off Udemy course coupons in programming, cloud, cybersecurity, and AI updated every 6 hours.",
+        "udemy",
+        udemy_courses,
+        now_utc
+    )
+    render_html_page(
         "games.html",
         "Limited-Time Free PC Games & Giveaways Today",
         "Active 100% free game giveaways across Steam, Epic Games, and GOG verified automatically.",
@@ -471,11 +515,27 @@ def build_track2_evergreen_hub(offers: list[dict], now_utc: datetime) -> None:
         now_utc
     )
     render_html_page(
+        "free-steam-epic-games.html",
+        "Free Steam, Epic Games & GOG Giveaways Today",
+        "Daily verified list of 100% free PC game giveaways, Steam keys, and Epic Games Store freebies.",
+        "steam_epic",
+        steam_epic_games,
+        now_utc
+    )
+    render_html_page(
         "ai-deals.html",
         "Verified AI Tools & SaaS Discounts Today",
         "Curated discounts and free trials for AI tools, developer utilities, and SaaS platforms.",
         "ai",
         ai_saas,
+        now_utc
+    )
+    render_html_page(
+        "free-ai-tools.html",
+        "Best Free AI Tools, Developer APIs & AI Deals Today",
+        "Discover verified free AI tools, LLM utilities, automation software, and limited-time AI discounts.",
+        "ai_tools",
+        ai_tools,
         now_utc
     )
 
@@ -487,7 +547,15 @@ def build_track2_evergreen_hub(offers: list[dict], now_utc: datetime) -> None:
     )
 
     lastmod = now_utc.strftime("%Y-%m-%d")
-    pages = ["", "courses.html", "games.html", "ai-deals.html"]
+    pages = [
+        "",
+        "courses.html",
+        "free-udemy-courses.html",
+        "games.html",
+        "free-steam-epic-games.html",
+        "ai-deals.html",
+        "free-ai-tools.html",
+    ]
     url_nodes = "".join(
         f"<url><loc>{HUB_BASE_URL}/{p}</loc><lastmod>{lastmod}</lastmod><changefreq>hourly</changefreq></url>"
         for p in pages
@@ -635,7 +703,6 @@ def submit_indexnow_batch(host: str, key: str, key_location: str, url_list: list
 
 
 def run_track4_indexnow(state: dict, offers: list[dict], hub_changed: bool) -> None:
-    # 1. Ping main domain new English offers only if key file is already deployed on honestvalueradar.com
     site_key_url = f"https://{SITE_HOST}/{SITE_INDEXNOW_KEY}.txt"
     notified = set(state.get("notified_site_urls", []))
     new_site_urls = [o["url"] for o in offers if o["url"] not in notified]
@@ -651,15 +718,17 @@ def run_track4_indexnow(state: dict, offers: list[dict], hub_changed: bool) -> N
         else:
             print("[TRACK 4 - IndexNow Site] Waiting for Hugo build to publish key file on main site.")
 
-    # 2. Ping Evergreen Hub pages when updated and custom domain is active
     if hub_changed:
         hub_key_url = f"{HUB_BASE_URL}/{HUB_INDEXNOW_KEY}.txt"
         if verify_key_file_live(hub_key_url, HUB_INDEXNOW_KEY):
             hub_urls = [
                 f"{HUB_BASE_URL}/",
                 f"{HUB_BASE_URL}/courses.html",
+                f"{HUB_BASE_URL}/free-udemy-courses.html",
                 f"{HUB_BASE_URL}/games.html",
-                f"{HUB_BASE_URL}/ai-deals.html"
+                f"{HUB_BASE_URL}/free-steam-epic-games.html",
+                f"{HUB_BASE_URL}/ai-deals.html",
+                f"{HUB_BASE_URL}/free-ai-tools.html",
             ]
             try:
                 submit_indexnow_batch(HUB_HOST, HUB_INDEXNOW_KEY, hub_key_url, hub_urls)
@@ -681,13 +750,17 @@ def main() -> None:
     offers = update_offer_pool(state, raw_items, now_utc)
     digest_payload = json.dumps(
         {
+            "version": "v2-keyword-hub",
             "hub": HUB_BASE_URL,
             "offers": [(o["url"], o["title"], o["score"]) for o in offers]
         },
         ensure_ascii=False
     )
     new_hash = hashlib.sha256(digest_payload.encode("utf-8")).hexdigest()
-    has_changed = (new_hash != state.get("last_digest_hash")) or (not Path("docs/index.html").exists())
+    has_changed = (
+        (new_hash != state.get("last_digest_hash"))
+        or (not Path("docs/free-udemy-courses.html").exists())
+    )
 
     if not has_changed:
         print("[BRAIN] Zero-Spam Guard: No new English offers since last run. Skipping writes.")
@@ -701,7 +774,7 @@ def main() -> None:
 
     try:
         build_track2_evergreen_hub(offers, now_utc)
-        print("[TRACK 2 - Evergreen Hub] Updated docs/ HTML & sitemap")
+        print("[TRACK 2 - Evergreen Hub] Updated 7 SEO pages & sitemap")
     except Exception as exc:
         print(f"[TRACK 2 - Evergreen Hub] Error: {exc}")
 
