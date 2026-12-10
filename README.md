@@ -1,14 +1,14 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2026-12-10 13:43 UTC` • Active deals: **25**
+> **Auto-updated English Radar** • Last verified: `2026-12-10 14:18 UTC` • Active deals: **40**
 
-Browse the live web hub: **[Evergreen Deals Hub](https://elhadjmenouar-art.github.io/daily-free-courses-and-ai-deals/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
+Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
 
 ### Clean English RSS Feeds (Zero Non-English Noise)
-- **All English Deals:** `https://elhadjmenouar-art.github.io/daily-free-courses-and-ai-deals/feeds/all-english.xml`
-- **100% Free Courses:** `https://elhadjmenouar-art.github.io/daily-free-courses-and-ai-deals/feeds/free-courses.xml`
-- **Limited-Time Free Games:** `https://elhadjmenouar-art.github.io/daily-free-courses-and-ai-deals/feeds/free-games.xml`
-- **Verified AI & SaaS Deals:** `https://elhadjmenouar-art.github.io/daily-free-courses-and-ai-deals/feeds/ai-deals.xml`
+- **All English Deals:** `https://deals.honestvalueradar.com/feeds/all-english.xml`
+- **100% Free Courses:** `https://deals.honestvalueradar.com/feeds/free-courses.xml`
+- **Limited-Time Free Games:** `https://deals.honestvalueradar.com/feeds/free-games.xml`
+- **Verified AI & SaaS Deals:** `https://deals.honestvalueradar.com/feeds/ai-deals.xml`
 
 ---
 
@@ -23,6 +23,12 @@ Browse the live web hub: **[Evergreen Deals Hub](https://elhadjmenouar-art.githu
 - **[Complete Sales Training in 2.5 Hours + AI Sales Blueprint (Udemy)](https://honestvalueradar.com/offers/crs_stud_23_90058/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
 - **[CompTIA Security+ SY0-801 Practice Tests: 5 Weighted Exams (Udemy)](https://honestvalueradar.com/offers/crs_stud_13_59817/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
 - **[Disaster Recovery for Windows Server, Hyper-V and Azure (Udemy)](https://honestvalueradar.com/offers/crs_stud_22_88714/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
+- **[Fhir: Essentials Of Healthcare Interoperability (Udemy)](https://honestvalueradar.com/offers/crs_stud_3_99291/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
+- **[Financial Analyst and Modeling Mastery Bundle (Udemy)](https://honestvalueradar.com/offers/crs_stud_9_71375/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
+- **[Forward Deployed Engineer (FDE) Crash course 2027-28 (Udemy)](https://honestvalueradar.com/offers/crs_stud_15_93562/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
+- **[IFRS S1 & S2: 2026 Sustainability Reporting Test Prep (Udemy)](https://honestvalueradar.com/offers/crs_stud_20_22691/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
+- **[JUnit 5, Mockito, PowerMock, TDD, BDD & ATTD (Udemy)](https://honestvalueradar.com/offers/crs_stud_8_5592/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
+- **[Kubernetes for AI/ML Practice Tests: GPU & Kubeflow (Udemy)](https://honestvalueradar.com/offers/crs_stud_14_58690/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
 
 ## Limited-Time Free Games
 
