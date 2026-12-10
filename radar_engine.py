@@ -21,7 +21,7 @@ REPO_URL = "https://github.com/elhadjmenouar-art/daily-free-courses-and-ai-deals
 
 WEBSUB_HUB = "https://pubsubhubbub.appspot.com/"
 INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
-USER_AGENT = "HonestValueRadar-GrowthEngine/1.1 (+https://honestvalueradar.com)"
+USER_AGENT = "HonestValueRadar-GrowthEngine/1.2 (+https://honestvalueradar.com)"
 
 STATE_PATH = Path("data/state.json")
 DOCS_DIR = Path("docs")
@@ -236,7 +236,6 @@ def update_offer_pool(state: dict, raw_items: list[dict], now_utc: datetime) -> 
     now_iso = now_utc.isoformat()
     cutoff = now_utc - timedelta(days=10)
 
-    # Prune expired offers older than 10 days and sanitize stored titles
     pruned_map = {}
     for url, entry in offers_map.items():
         try:
@@ -248,13 +247,11 @@ def update_offer_pool(state: dict, raw_items: list[dict], now_utc: datetime) -> 
             pass
     offers_map = pruned_map
 
-    # Re-verify existing top offers so 404 pages are removed immediately
     for url in list(offers_map.keys())[:25]:
         if not is_link_alive(url):
             print(f"[GUARD] Removed expired offer (404): {url}")
             offers_map.pop(url, None)
 
-    # Evaluate new candidate items (max 25 checks per run)
     checked = 0
     for item in raw_items:
         url = item["url"]
@@ -282,7 +279,6 @@ def update_offer_pool(state: dict, raw_items: list[dict], now_utc: datetime) -> 
             "added_at": parse_timestamp(item["pub_date"], now_iso)
         }
 
-    # Keep top 20 per category sorted by score and freshness
     final_offers = []
     trimmed_map = {}
     for cat in ("courses", "games", "ai_saas"):
@@ -385,9 +381,9 @@ def render_html_page(
         cards_html.append(
             f'<article class="card">'
             f'<span class="badge">{esc(label)}</span>'
-            f'<h2><a href="{esc(o["url"])}" target="_blank" rel="noopener">{esc(o["title"])}</a></h2>'
+            f'<h2><a href="{esc(o["url"])}">{esc(o["title"])}</a></h2>'
             f'<p>{esc(o["description"])}</p>'
-            f'<a class="cta" href="{esc(o["url"])}" target="_blank" rel="noopener">Claim Deal on HonestValueRadar &rarr;</a>'
+            f'<a class="cta" href="{esc(o["url"])}">Claim Deal on HonestValueRadar &rarr;</a>'
             f'</article>'
         )
 
@@ -405,6 +401,8 @@ def render_html_page(
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(page_title)} | HonestValueRadar Hub</title>
   <meta name="description" content="{esc(meta_desc)}">
+  <link rel="preconnect" href="https://{SITE_HOST}">
+  <link rel="dns-prefetch" href="https://{SITE_HOST}">
   <link rel="canonical" href="{esc(canonical)}">
   <link rel="alternate" type="application/rss+xml" title="All English Deals RSS" href="{HUB_BASE_URL}/feeds/all-english.xml">
   <meta property="og:title" content="{esc(page_title)}">
@@ -446,7 +444,7 @@ def render_html_page(
         {nav_link("free-steam-epic-games.html", "Steam &amp; Epic Freebies", "steam_epic")}
         {nav_link("ai-deals.html", "AI &amp; SaaS Deals", "ai")}
         {nav_link("free-ai-tools.html", "Free AI Tools", "ai_tools")}
-        <a href="https://{SITE_HOST}/" target="_blank" rel="noopener">Main Radar &nearr;</a>
+        <a href="https://{SITE_HOST}/">Main Radar &rarr;</a>
       </nav>
     </header>
     <main class="grid">
@@ -750,7 +748,7 @@ def main() -> None:
     offers = update_offer_pool(state, raw_items, now_utc)
     digest_payload = json.dumps(
         {
-            "version": "v2-keyword-hub",
+            "version": "v3-instant-nav",
             "hub": HUB_BASE_URL,
             "offers": [(o["url"], o["title"], o["score"]) for o in offers]
         },
