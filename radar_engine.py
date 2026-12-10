@@ -14,8 +14,8 @@ SOURCE_FEED_URL = "https://honestvalueradar.com/index.xml"
 SITE_HOST = "honestvalueradar.com"
 SITE_INDEXNOW_KEY = "7f4c9a2e8b1d6f30a5e2c9d4b7a1e8f3"
 
-HUB_BASE_URL = "https://elhadjmenouar-art.github.io/daily-free-courses-and-ai-deals"
-HUB_HOST = "elhadjmenouar-art.github.io"
+HUB_BASE_URL = "https://deals.honestvalueradar.com"
+HUB_HOST = "deals.honestvalueradar.com"
 HUB_INDEXNOW_KEY = "8a3e1c9d4f2b7e60c1a8d5f3b9e2c4a1"
 REPO_URL = "https://github.com/elhadjmenouar-art/daily-free-courses-and-ai-deals"
 
@@ -479,6 +479,7 @@ def build_track2_evergreen_hub(offers: list[dict], now_utc: datetime) -> None:
         now_utc
     )
 
+    (DOCS_DIR / "CNAME").write_text(f"{HUB_HOST}\n", encoding="utf-8")
     (DOCS_DIR / f"{HUB_INDEXNOW_KEY}.txt").write_text(HUB_INDEXNOW_KEY, encoding="utf-8")
     (DOCS_DIR / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\nSitemap: {HUB_BASE_URL}/sitemap.xml\n",
@@ -650,7 +651,7 @@ def run_track4_indexnow(state: dict, offers: list[dict], hub_changed: bool) -> N
         else:
             print("[TRACK 4 - IndexNow Site] Waiting for Hugo build to publish key file on main site.")
 
-    # 2. Ping Evergreen Hub pages when updated and GitHub Pages is active
+    # 2. Ping Evergreen Hub pages when updated and custom domain is active
     if hub_changed:
         hub_key_url = f"{HUB_BASE_URL}/{HUB_INDEXNOW_KEY}.txt"
         if verify_key_file_live(hub_key_url, HUB_INDEXNOW_KEY):
@@ -679,7 +680,10 @@ def main() -> None:
 
     offers = update_offer_pool(state, raw_items, now_utc)
     digest_payload = json.dumps(
-        [(o["url"], o["title"], o["score"]) for o in offers],
+        {
+            "hub": HUB_BASE_URL,
+            "offers": [(o["url"], o["title"], o["score"]) for o in offers]
+        },
         ensure_ascii=False
     )
     new_hash = hashlib.sha256(digest_payload.encode("utf-8")).hexdigest()
