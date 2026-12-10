@@ -1,6 +1,6 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2026-12-10 14:44 UTC` • Active deals: **40**
+> **Auto-updated English Radar** • Last verified: `2026-12-10 15:45 UTC` • Active deals: **40**
 
 Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
 
