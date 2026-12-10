@@ -1,8 +1,13 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2026-12-10 14:18 UTC` • Active deals: **40**
+> **Auto-updated English Radar** • Last verified: `2026-12-10 14:44 UTC` • Active deals: **40**
 
 Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
+
+### Topic Directories
+- **[100% Free Online Courses](https://deals.honestvalueradar.com/courses.html)** | **[Free Udemy Coupons](https://deals.honestvalueradar.com/free-udemy-courses.html)**
+- **[Limited-Time Free Games](https://deals.honestvalueradar.com/games.html)** | **[Free Steam & Epic Games](https://deals.honestvalueradar.com/free-steam-epic-games.html)**
+- **[AI & SaaS Deals](https://deals.honestvalueradar.com/ai-deals.html)** | **[Free AI Tools Directory](https://deals.honestvalueradar.com/free-ai-tools.html)**
 
 ### Clean English RSS Feeds (Zero Non-English Noise)
 - **All English Deals:** `https://deals.honestvalueradar.com/feeds/all-english.xml`
@@ -14,7 +19,7 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 
 ## 100% Free Courses & Certifications
 
-- **[[Nuevo] AWS Certified Solutions Architect Associate (Udemy)](https://honestvalueradar.com/offers/crs_stud_11_96944/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
+- **[AWS Certified Solutions Architect Associate (Udemy)](https://honestvalueradar.com/offers/crs_stud_11_96944/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
 - **[1Z0-1065-26 Practice Tests: Oracle Procurement Cloud 2026 (Udemy)](https://honestvalueradar.com/offers/crs_stud_10_44035/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
 - **[Advanced SQL & MySQL for Business Analytics: Exams (Udemy)](https://honestvalueradar.com/offers/crs_stud_30_59586/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
 - **[Bootcamp AZ-900: Microsoft Azure Fundamentals Course (Udemy)](https://honestvalueradar.com/offers/crs_stud_0_16219/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 10, 2026 · 02:34 UTC.
