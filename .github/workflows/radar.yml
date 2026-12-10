@@ -1,0 +1,36 @@
+name: English Growth Radar
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Deterministic Growth Brain
+        run: python radar_engine.py
+
+      - name: Commit and push updates if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md data/ docs/
+            git commit -m "chore: update verified English deals and feeds"
+            git push
+          else
+            echo "No new changes to commit."
+          fi
