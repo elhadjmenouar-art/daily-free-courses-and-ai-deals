@@ -1,6 +1,6 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2026-12-17 00:18 UTC` • Active deals: **36**
+> **Auto-updated English Radar** • Last verified: `2026-12-17 13:24 UTC` • Active deals: **36**
 
 Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
 
@@ -19,34 +19,34 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 
 ## 100% Free Courses & Certifications
 
-- **[AWS Advanced Networking Specialty ANS-C01 Practice Tests (Udemy)](https://honestvalueradar.com/offers/crs_stud_2_7914/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Claude Certified Associate (Foundations) CCAO-F Exam 2026 (Udemy)](https://honestvalueradar.com/offers/crs_stud_28_99782/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Claude Certified Developer – Foundations CCDV-F Exam 2026 (Udemy)](https://honestvalueradar.com/offers/crs_stud_29_24650/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 16, 2026 · 20:52 UTC.
-- **[CompTIA SecAI+ CY0-001 Exam 2026 (Udemy)](https://honestvalueradar.com/offers/crs_stud_21_4672/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Google Professional Cloud DevOps Engineer Practice Tests (Udemy)](https://honestvalueradar.com/offers/crs_stud_5_11880/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Google Professional Data Engineer GCP PDE Practice Tests (Udemy)](https://honestvalueradar.com/offers/crs_stud_1_23100/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Google Professional Machine Learning Engineer PMLE Tests (Udemy)](https://honestvalueradar.com/offers/crs_stud_4_17180/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 16, 2026 · 20:52 UTC.
-- **[IBM Cloud Professional Architect C1000-172 Practice Tests (Udemy)](https://honestvalueradar.com/offers/crs_stud_0_7005/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Microsoft Azure AI Fundamentals AI-901 Exam 2026 (Udemy)](https://honestvalueradar.com/offers/crs_stud_20_20926/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Cisco Tetration (Udemy)](https://honestvalueradar.com/offers/crs_stud_3_59158/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 16, 2026 · 05:39 UTC.
+- **[AI-Powered Change Management for Digital Transformation (Udemy)](https://honestvalueradar.com/offers/crs_stud_17_25011/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 17, 2026 · 04:57 UTC.
+- **[AWS Certified Data Engineer – Associate Practice Tests 2026 (Udemy)](https://honestvalueradar.com/offers/crs_stud_0_36147/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Bootcamp AZ-900: Microsoft Azure Fundamentals Course (Udemy)](https://honestvalueradar.com/offers/crs_stud_12_86082/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 17, 2026 · 04:57 UTC.
+- **[C and C++ for Beginners: Step-by-Step to Mastery (Udemy)](https://honestvalueradar.com/offers/crs_stud_5_63312/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 17, 2026 · 04:57 UTC.
+- **[C++ – Modern C++ Programming Language Made Easy (Udemy)](https://honestvalueradar.com/offers/crs_stud_6_41453/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Computer Engineering Mastery:From Beginner to Expert in 2026 (Udemy)](https://honestvalueradar.com/offers/crs_stud_4_88398/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 17, 2026 · 04:57 UTC.
+- **[CSS Practice Tests: 280+ Questions from Basics to Advanced (Udemy)](https://honestvalueradar.com/offers/crs_stud_20_78094/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Hybrid Work Mastery: Communication & Productivity Training (Udemy)](https://honestvalueradar.com/offers/crs_stud_15_68436/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Kubernetes & Cloud Native Associate (KCNA) Practice Tests (Udemy)](https://honestvalueradar.com/offers/crs_stud_16_7732/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Master Statistics for Business & Data Science 2026 (Udemy)](https://honestvalueradar.com/offers/crs_stud_18_24950/)** `VERIFIED DEAL` — Verified 100% off offer on Udemy. Checked Dec 17, 2026 · 04:57 UTC.
 
 ## Limited-Time Free Games
 
-- **[007 First Light: Ops Radiant Outfit Key Giveaway (PC, Playstation 5, Xbox Series X|S, Nintendo Switch)](https://honestvalueradar.com/offers/gp_3656/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Playstation 5, Xbox Series X|S, Nintendo Switch. Checked Dec 16, 2026 · 20:52 UTC.
-- **[360 Total Security 12.0 Premium (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_0_64658/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 16, 2026 · 20:52 UTC.
-- **[3on3 FreeStyle: 10th Anniversary Memory Pack Steam Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3868/)** `100% FREE` — Verified 100% off offer on PC, Steam. Checked Dec 16, 2026 · 20:52 UTC.
-- **[AOMEI 2026 Christmas & New Year Carnival Giveaway (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_1_10009/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Coolmuster iPhone Backup Extractor 4.0.4 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_3_13460/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Find My Files 2025 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_2_77410/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Horn (Mobile) Giveaway (Android, iOS)](https://honestvalueradar.com/offers/gp_3880/)** `VERIFIED DEAL` — Verified 100% off offer on Android, iOS. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Idle Champions Lae'zel Key Giveaway (PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS)](https://honestvalueradar.com/offers/gp_3582/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Playstation 5, Xbox Series X|S, Playstation 4, Xbox One, Android, iOS. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Last Room (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3331/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Leaper (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3316/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 16, 2026 · 20:52 UTC.
-- **[MOLOKAUST (itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3829/)** `100% FREE` — Verified 100% off offer on PC, Itch.io, DRM-Free. Checked Dec 16, 2026 · 20:52 UTC.
-- **[My Darkest Witch (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3346/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 16, 2026 · 20:52 UTC.
-- **[Mysterious House (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3334/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 16, 2026 · 20:52 UTC.
-- **[PInlody Midnight Gold (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3877/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Epic Games Store. Checked Dec 16, 2026 · 20:52 UTC.
-- **[RIDE 6 Welcome Bikes Pack Steam Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3785/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 16, 2026 · 20:52 UTC.
+- **[360 Total Security 12.0 Premium (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_0_15409/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 17, 2026 · 04:57 UTC.
+- **[AOMEI 2026 Christmas & New Year Carnival Giveaway (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_1_72107/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Best Plumber (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3328/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Bunnyhop (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3886/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Epic Games Store. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Coolmuster iPhone Backup Extractor 4.0.4 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_3_94376/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Courier of the Dead (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3887/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Epic Games Store. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Dead by Daylight 100k Bloodpoints Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_1546/)** `VERIFIED DEAL` — Verified 100% off offer on PC. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Deadswitch Combat Vehicle Bundle Steam Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3718/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Dwarven Realms (Steam) Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3716/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Edge of Memories - Legacy Costume Pack Steam Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3867/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Everwind AW-51 Pack Steam Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3803/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Fantasy Grounds Dragons NPC Dice Pack Volume 1 Steam Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3719/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Find My Files 2025 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_2_78276/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 17, 2026 · 04:57 UTC.
+- **[GOALS: AMD Kit Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3704/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 17, 2026 · 04:57 UTC.
+- **[Kettlebell: Inferno Hotel Afterimage Effect Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3849/)** `VERIFIED DEAL` — Verified 100% off offer on PC. Checked Dec 17, 2026 · 04:57 UTC.
 
 ## Verified AI & SaaS Deals
 
