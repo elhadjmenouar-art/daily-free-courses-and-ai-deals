@@ -1,6 +1,6 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2026-12-23 23:12 UTC` • Active deals: **23**
+> **Auto-updated English Radar** • Last verified: `2026-12-24 06:21 UTC` • Active deals: **26**
 
 Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
 
@@ -23,24 +23,27 @@ _No active verified deals in this category right now. Check back in a few hours.
 
 ## Limited-Time Free Games
 
-- **[007 First Light: Ops Radiant Outfit Key Giveaway (PC, Playstation 5, Xbox Series X|S, Nintendo Switch)](https://honestvalueradar.com/offers/gp_3656/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Playstation 5, Xbox Series X|S, Nintendo Switch. Checked Dec 23, 2026 · 18:46 UTC.
-- **[3on3 FreeStyle: 10th Anniversary Memory Pack Steam Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3868/)** `100% FREE` — Verified 100% off offer on PC, Steam. Checked Dec 23, 2026 · 18:46 UTC.
-- **[ANCIENT EVIL (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3340/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 23, 2026 · 18:46 UTC.
-- **[Ashampoo COLOR #8 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_1_55798/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 23, 2026 · 18:46 UTC.
-- **[Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3903/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 23, 2026 · 18:46 UTC.
-- **[Battle Ram (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3324/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 23, 2026 · 18:46 UTC.
-- **[Best Plumber (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3328/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 23, 2026 · 18:46 UTC.
-- **[CopyShelf (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_0_64639/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 23, 2026 · 18:46 UTC.
-- **[Deadswitch Combat Vehicle Bundle Steam Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3718/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 23, 2026 · 18:46 UTC.
-- **[Dwarven Realms (Steam) Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3716/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 23, 2026 · 18:46 UTC.
-- **[Epic Extras (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3890/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Epic Games Store. Checked Dec 23, 2026 · 18:46 UTC.
-- **[Fortune Seller (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3907/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Epic Games Store. Checked Dec 23, 2026 · 18:46 UTC.
-- **[GOALS: AMD Kit Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3704/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 23, 2026 · 18:46 UTC.
-- **[Last Room (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3331/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 23, 2026 · 18:46 UTC.
-- **[MobiKin Assistant for Android 5.4.67 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_4_88491/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 23, 2026 · 18:46 UTC.
+- **[Ashampoo COLOR #8 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_1_39105/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 24, 2026 · 05:13 UTC.
+- **[Bunnyhop (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3886/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Epic Games Store. Checked Dec 24, 2026 · 05:13 UTC.
+- **[CopyShelf (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_0_78875/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 24, 2026 · 05:13 UTC.
+- **[Courier of the Dead (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3887/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Epic Games Store. Checked Dec 24, 2026 · 05:13 UTC.
+- **[Dead by Daylight 100k Bloodpoints Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_1546/)** `VERIFIED DEAL` — Verified 100% off offer on PC. Checked Dec 24, 2026 · 05:13 UTC.
+- **[Everwind AW-51 Pack Steam Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3803/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 24, 2026 · 05:13 UTC.
+- **[Fantasy Grounds Dragons NPC Dice Pack Volume 1 Steam Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3719/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 24, 2026 · 05:13 UTC.
+- **[Kettlebell: Inferno Hotel Afterimage Effect Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3849/)** `VERIFIED DEAL` — Verified 100% off offer on PC. Checked Dec 24, 2026 · 05:13 UTC.
+- **[Leaper (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3316/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 24, 2026 · 05:13 UTC.
+- **[Let My Family In Playtest (Steam) Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3904/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 24, 2026 · 05:13 UTC.
+- **[MobiKin Assistant for Android 5.4.67 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_4_18508/)** `VERIFIED DEAL` — Verified 100% off offer on Giveaway of the Day. Checked Dec 24, 2026 · 05:13 UTC.
+- **[Mysterious House (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3334/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 24, 2026 · 05:13 UTC.
+- **[Neverwinter: Cape of the Noble North Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3675/)** `VERIFIED DEAL` — Verified 100% off offer on PC. Checked Dec 24, 2026 · 05:13 UTC.
+- **[PInlody Midnight Gold (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3877/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Epic Games Store. Checked Dec 24, 2026 · 05:13 UTC.
+- **[RIDE 6 Welcome Bikes Pack Steam Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3785/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 24, 2026 · 05:13 UTC.
 
 ## Verified AI & SaaS Deals
 
+- **[50 free AI minutes for use in the first month of a new invideo AI subscription (InVideo)](https://honestvalueradar.com/offers/adm_849221/)** `100% FREE` — Verified 50% off offer on InVideo. Checked Dec 24, 2026 · 05:13 UTC.
+- **[Free Cloud Retouch bonuses & 20% off for all plugins (Retouch4me)](https://honestvalueradar.com/offers/adm_839770/)** `100% FREE` — Verified 20% off offer on Retouch4me. Checked Dec 24, 2026 · 05:13 UTC.
+- **[Invideo AI 50% off! (InVideo)](https://honestvalueradar.com/offers/adm_680465/)** `VERIFIED DEAL` — Verified 50% off offer on InVideo. Checked Dec 24, 2026 · 05:13 UTC.
 - **[10% Lifetime Discount on Hosting & VPS! (HyperHost)](https://honestvalueradar.com/offers/adm_898811/)** `VERIFIED DEAL` — Verified 10% off offer on HyperHost. Checked Dec 16, 2026 · 16:57 UTC.
 - **[24% Lifetime Discount on Hosting & VPS! (HyperHost)](https://honestvalueradar.com/offers/adm_898810/)** `VERIFIED DEAL` — Verified 24% off offer on HyperHost. Checked Dec 16, 2026 · 16:57 UTC.
 - **[50% Lifetime Discount on VPN! (HyperHost)](https://honestvalueradar.com/offers/adm_898812/)** `VERIFIED DEAL` — Verified 50% off offer on HyperHost. Checked Dec 16, 2026 · 16:57 UTC.
