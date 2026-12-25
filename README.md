@@ -1,6 +1,6 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2026-12-25 06:23 UTC` • Active deals: **44**
+> **Auto-updated English Radar** • Last verified: `2026-12-25 18:48 UTC` • Active deals: **46**
 
 Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
 
@@ -37,21 +37,21 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 
 ## Limited-Time Free Games
 
-- **[Ashampoo COLOR #8 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_fd81ebc9c109/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 25, 2026 · 01:20 UTC. Direct official claim link with zero pop-ups.
-- **[007 First Light: Ops Radiant Outfit Key Giveaway (PC, Playstation 5, Xbox Series X|S, Nintendo Switch)](https://honestvalueradar.com/offers/gp_3656/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Playstation 5, Xbox Series X|S, Nintendo Switch. Checked Dec 24, 2026 · 18:25 UTC.
-- **[3on3 FreeStyle: 10th Anniversary Memory Pack Steam Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3868/)** `100% FREE` — Verified 100% off offer on PC, Steam. Checked Dec 24, 2026 · 18:25 UTC.
-- **[ANCIENT EVIL (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3340/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 24, 2026 · 18:25 UTC.
-- **[Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3903/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 24, 2026 · 18:25 UTC.
-- **[Battle Ram (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3324/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 24, 2026 · 18:25 UTC.
-- **[Best Plumber (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3328/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 24, 2026 · 18:25 UTC.
-- **[Calico (Mobile) Giveaway (Epic Games Store, Android, iOS)](https://honestvalueradar.com/offers/gp_3909/)** `VERIFIED DEAL` — Verified 100% off offer on Epic Games Store, Android, iOS. Checked Dec 24, 2026 · 18:25 UTC.
-- **[Deadswitch Combat Vehicle Bundle Steam Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3718/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 24, 2026 · 18:25 UTC.
-- **[Dwarven Realms (Steam) Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3716/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 24, 2026 · 18:25 UTC.
-- **[Epic Extras (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3890/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Epic Games Store. Checked Dec 24, 2026 · 18:25 UTC.
-- **[GOALS: AMD Kit Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3704/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Steam. Checked Dec 24, 2026 · 18:25 UTC.
-- **[Last Room (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3331/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 24, 2026 · 18:25 UTC.
-- **[My Darkest Witch (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3346/)** `100% FREE` — Verified 100% off offer on PC, DRM-Free. Checked Dec 24, 2026 · 18:25 UTC.
-- **[Sea of Stars: Sunset Edition (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3908/)** `VERIFIED DEAL` — Verified 100% off offer on PC, Epic Games Store. Checked Dec 24, 2026 · 18:25 UTC.
+- **[Assassin at Crimson Keep (itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_1669/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[DEATHLOOP (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3183/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[Dire Echo (itchio) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3676/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[Easy as Pi (Itch.io) Giveaway (PC, Itch.io)](https://honestvalueradar.com/offers/gp_3911/)** `VERIFIED DEAL` — 100% free PC, Itch.io offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[Exit Limbo: Opening (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_819/)** `100% FREE` — 100% free PC, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[Hotdog Killer (Itch.io) Giveaway (PC, Itch.io)](https://honestvalueradar.com/offers/gp_3913/)** `VERIFIED DEAL` — 100% free PC, Itch.io offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[Labyrinthine Dreams (Itch.io) Giveaway (PC, Itch.io)](https://honestvalueradar.com/offers/gp_3914/)** `VERIFIED DEAL` — 100% free PC, Itch.io offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[Liminal Lane (itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3628/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[Liminal Space Holiday (Itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3771/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[Madness Inside (itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3096/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[Maze Burrow (itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3386/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[Memoria (GOG) Giveaway (PC, GOG)](https://honestvalueradar.com/offers/gp_3910/)** `VERIFIED DEAL` — 100% free PC, GOG offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[NIGHTBELL (Itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3697/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[Poubelle City (Itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3765/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
+- **[Saga of the Moon Priestess (Itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3432/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
 
 ## Verified AI & SaaS Deals
 
