@@ -1,6 +1,6 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2026-12-25 18:48 UTC` • Active deals: **46**
+> **Auto-updated English Radar** • Last verified: `2026-12-26 06:10 UTC` • Active deals: **46**
 
 Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
 
@@ -19,6 +19,7 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 
 ## 100% Free Courses & Certifications
 
+- **[SnowPro: MLOps Engineer (MLA-C01) — 1500 Exam Questions (Udemy)](https://honestvalueradar.com/offers/crs_cour_cb735b79a527/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 26, 2026 · 04:35 UTC. Direct official claim link with zero pop-ups.
 - **[AI Enabled SAFe Product Owner (Udemy)](https://honestvalueradar.com/offers/crs_cour_716b00dbd67a/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
 - **[AI for Scrum Masters (Udemy)](https://honestvalueradar.com/offers/crs_cour_c146bba70b25/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
 - **[AI-Powered Design (Udemy)](https://honestvalueradar.com/offers/crs_cour_092fafe1605a/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
@@ -33,10 +34,12 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 - **[ISO/IEC 27001 Lead Auditor: Practice Tests 2027 (Udemy)](https://honestvalueradar.com/offers/crs_cour_7a4e169d1576/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
 - **[Master Agile & Scrum Basics (Udemy)](https://honestvalueradar.com/offers/crs_cour_33541c871ae2/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
 - **[Microsoft Copilot for Everyday Work (Udemy)](https://honestvalueradar.com/offers/crs_cour_7f921e5637ac/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
-- **[Modelagem financeira com IA generativa: guia prático (Udemy)](https://honestvalueradar.com/offers/crs_cour_d8c06b6169e4/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
 
 ## Limited-Time Free Games
 
+- **[Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway (PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S)](https://honestvalueradar.com/offers/gp_3916/)** `VERIFIED DEAL` — 100% free PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S offer verified on Dec 26, 2026 · 04:35 UTC. Direct official claim link with zero pop-ups.
+- **[The Seven Enchantments (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3915/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Dec 26, 2026 · 04:35 UTC. Direct official claim link with zero pop-ups.
+- **[Together After Dark (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3555/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Dec 26, 2026 · 04:35 UTC. Direct official claim link with zero pop-ups.
 - **[Assassin at Crimson Keep (itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_1669/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
 - **[DEATHLOOP (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3183/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
 - **[Dire Echo (itchio) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3676/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
@@ -49,9 +52,6 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 - **[Madness Inside (itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3096/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
 - **[Maze Burrow (itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3386/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
 - **[Memoria (GOG) Giveaway (PC, GOG)](https://honestvalueradar.com/offers/gp_3910/)** `VERIFIED DEAL` — 100% free PC, GOG offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
-- **[NIGHTBELL (Itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3697/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
-- **[Poubelle City (Itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3765/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
-- **[Saga of the Moon Priestess (Itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3432/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
 
 ## Verified AI & SaaS Deals
 
