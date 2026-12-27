@@ -1,6 +1,6 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2026-12-26 22:00 UTC` • Active deals: **45**
+> **Auto-updated English Radar** • Last verified: `2026-12-27 13:35 UTC` • Active deals: **45**
 
 Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
 
@@ -19,6 +19,13 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 
 ## 100% Free Courses & Certifications
 
+- **[AAIA Advanced in AI Audit: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_6a9f2255c237/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 27, 2026 · 12:41 UTC. Direct official claim link with zero pop-ups.
+- **[AIGP AI Governance Professional: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_6dd77e3a95b4/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 27, 2026 · 12:41 UTC. Direct official claim link with zero pop-ups.
+- **[CCSP Cloud Security Professional: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_9319c303f2d7/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 27, 2026 · 12:41 UTC. Direct official claim link with zero pop-ups.
+- **[CompTIA SecAI+ CY0-001 AI Security: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_3ff90f9c4273/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 27, 2026 · 12:41 UTC. Direct official claim link with zero pop-ups.
+- **[CPMAI Managing AI Projects: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_59a7503a2f57/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 27, 2026 · 12:41 UTC. Direct official claim link with zero pop-ups.
+- **[ISO 42001 AI Management System: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_9154d6d6eb93/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 27, 2026 · 12:41 UTC. Direct official claim link with zero pop-ups.
+- **[ITIL 5 Foundation: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_f304d5b05cf0/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 27, 2026 · 12:41 UTC. Direct official claim link with zero pop-ups.
 - **[AI Enabled SAFe Product Owner (Udemy)](https://honestvalueradar.com/offers/crs_cour_9eb73dcf6c6c/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 26, 2026 · 21:24 UTC. Direct official claim link with zero pop-ups.
 - **[NFPA CFPE Certified Fire Plan Examiner Practice Tests (Udemy)](https://honestvalueradar.com/offers/crs_cour_63d4c3e4acb6/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 26, 2026 · 21:24 UTC. Direct official claim link with zero pop-ups.
 - **[Belajar bahasa Inggris melalui dialog nyata (Udemy)](https://honestvalueradar.com/offers/crs_cour_66fb1c61469f/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 26, 2026 · 12:27 UTC. Direct official claim link with zero pop-ups.
@@ -27,16 +34,10 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 - **[AI Enabled SAFe Product Owner (Udemy)](https://honestvalueradar.com/offers/crs_cour_716b00dbd67a/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
 - **[AI for Scrum Masters (Udemy)](https://honestvalueradar.com/offers/crs_cour_c146bba70b25/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
 - **[AI-Powered Design (Udemy)](https://honestvalueradar.com/offers/crs_cour_092fafe1605a/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
-- **[Anti-Money Laundering Basics for Non-Compliance Staff (Udemy)](https://honestvalueradar.com/offers/crs_cour_d39778564a39/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
-- **[APIs in PHP: PHP Rest API Crash Course 2026 (Udemy)](https://honestvalueradar.com/offers/crs_cour_61bd3e43bc86/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
-- **[Burnout Prevention & Resilience for Medical Managers (Udemy)](https://honestvalueradar.com/offers/crs_cour_2770978fbc97/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
-- **[Cross-Functional Collaboration: Clinical vs. IT Teams (Udemy)](https://honestvalueradar.com/offers/crs_cour_2091e47b2b3b/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
-- **[Deepfakes and AI-Powered Phishing: Employee Defence (Udemy)](https://honestvalueradar.com/offers/crs_cour_ada7ed4331e8/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
-- **[Digital Transformation: Stop Automating Chaos, 360+ Tools (Udemy)](https://honestvalueradar.com/offers/crs_cour_0e9ba6b219af/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
-- **[Embedded C Firmware Architecture - A Modular Approach (Udemy)](https://honestvalueradar.com/offers/crs_cour_efcb36dd6335/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
 
 ## Limited-Time Free Games
 
+- **[Turbo Play 3.1014 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_3e82a1bd210c/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 27, 2026 · 12:41 UTC. Direct official claim link with zero pop-ups.
 - **[Last Room (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3331/)** `100% FREE` — 100% free PC, DRM-Free offer verified on Dec 26, 2026 · 21:24 UTC. Direct official claim link with zero pop-ups.
 - **[UNBEATABLE (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3917/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Dec 26, 2026 · 21:24 UTC. Direct official claim link with zero pop-ups.
 - **[HT Parental Controls 26.10.28 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_ed28ecbb8829/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 26, 2026 · 12:27 UTC. Direct official claim link with zero pop-ups.
@@ -51,7 +52,6 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 - **[Hotdog Killer (Itch.io) Giveaway (PC, Itch.io)](https://honestvalueradar.com/offers/gp_3913/)** `VERIFIED DEAL` — 100% free PC, Itch.io offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
 - **[Labyrinthine Dreams (Itch.io) Giveaway (PC, Itch.io)](https://honestvalueradar.com/offers/gp_3914/)** `VERIFIED DEAL` — 100% free PC, Itch.io offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
 - **[Liminal Lane (itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3628/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
-- **[Liminal Space Holiday (Itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3771/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
 
 ## Verified AI & SaaS Deals
 
