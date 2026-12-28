@@ -1,6 +1,6 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2026-12-28 06:54 UTC` • Active deals: **45**
+> **Auto-updated English Radar** • Last verified: `2026-12-28 22:40 UTC` • Active deals: **45**
 
 Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
 
@@ -19,6 +19,7 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 
 ## 100% Free Courses & Certifications
 
+- **[SnowPro GenAI GES-C03 Certification | 600+ Practice Question (Udemy)](https://honestvalueradar.com/offers/crs_cour_6454e4282371/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 28, 2026 · 11:31 UTC. Direct official claim link with zero pop-ups.
 - **[Canadian Citizenship Test 2027: 6 Full Practice Exams (Udemy)](https://honestvalueradar.com/offers/crs_cour_7256cbfe2ac5/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 28, 2026 · 00:15 UTC. Direct official claim link with zero pop-ups.
 - **[Canadian Citizenship Test 2027: 6 Full Practice Exams (Udemy)](https://honestvalueradar.com/offers/crs_cour_1419755c7af0/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 27, 2026 · 21:53 UTC. Direct official claim link with zero pop-ups.
 - **[AAIA Advanced in AI Audit: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_6a9f2255c237/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 27, 2026 · 12:41 UTC. Direct official claim link with zero pop-ups.
@@ -33,10 +34,10 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 - **[Belajar bahasa Inggris melalui dialog nyata (Udemy)](https://honestvalueradar.com/offers/crs_cour_66fb1c61469f/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 26, 2026 · 12:27 UTC. Direct official claim link with zero pop-ups.
 - **[Học tiếng Anh qua hội thoại thực tế (Udemy)](https://honestvalueradar.com/offers/crs_cour_7e3133bacb29/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 26, 2026 · 12:27 UTC. Direct official claim link with zero pop-ups.
 - **[SnowPro: MLOps Engineer (MLA-C01) — 1500 Exam Questions (Udemy)](https://honestvalueradar.com/offers/crs_cour_cb735b79a527/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 26, 2026 · 04:35 UTC. Direct official claim link with zero pop-ups.
-- **[AI Enabled SAFe Product Owner (Udemy)](https://honestvalueradar.com/offers/crs_cour_716b00dbd67a/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 25, 2026 · 04:53 UTC. Direct official claim link with zero pop-ups.
 
 ## Limited-Time Free Games
 
+- **[iDealshare VideoGo (Win&Mac) 6.8.2 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_48f9fcbb2ac6/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 28, 2026 · 11:31 UTC. Direct official claim link with zero pop-ups.
 - **[Two Skateboards Driving Simulator (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3919/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Dec 28, 2026 · 00:15 UTC. Direct official claim link with zero pop-ups.
 - **[Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3903/)** `VERIFIED DEAL` — 100% free PC, Steam offer verified on Dec 27, 2026 · 21:53 UTC. Direct official claim link with zero pop-ups.
 - **[Monument Valley 3 (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3918/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Dec 27, 2026 · 21:53 UTC. Direct official claim link with zero pop-ups.
@@ -51,7 +52,6 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 - **[DEATHLOOP (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3183/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
 - **[Dire Echo (itchio) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3676/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
 - **[Easy as Pi (Itch.io) Giveaway (PC, Itch.io)](https://honestvalueradar.com/offers/gp_3911/)** `VERIFIED DEAL` — 100% free PC, Itch.io offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
-- **[Exit Limbo: Opening (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_819/)** `100% FREE` — 100% free PC, DRM-Free offer verified on Dec 25, 2026 · 18:04 UTC. Direct official claim link with zero pop-ups.
 
 ## Verified AI & SaaS Deals
 
