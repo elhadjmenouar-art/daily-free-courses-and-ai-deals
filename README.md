@@ -1,6 +1,6 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2026-12-31 19:58 UTC` • Active deals: **46**
+> **Auto-updated English Radar** • Last verified: `2027-01-01 07:11 UTC` • Active deals: **46**
 
 Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
 
@@ -37,21 +37,21 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 
 ## Limited-Time Free Games
 
+- **[Arena Breakout: Infinite Koen Pack Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3145/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
+- **[Dominion Synergy Gift Pack Key Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3373/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
+- **[GigaBash (Stove) Giveaway (PC)](https://honestvalueradar.com/offers/gp_3446/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
+- **[Madness Inside (itch.io) Giveaway (PC, Itch.io, DRM-Free)](https://honestvalueradar.com/offers/gp_3096/)** `100% FREE` — 100% free PC, Itch.io, DRM-Free offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
+- **[Tomb Raider Legacy of Atlantis: Lara Croft Wetsuit Skin Giveaway (PC, Playstation 5, Xbox One)](https://honestvalueradar.com/offers/gp_3408/)** `VERIFIED DEAL` — 100% free PC, Playstation 5, Xbox One offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
+- **[Untrusted 10K Credits Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3475/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
+- **[Vampire Master Gift Pack Codes Giveaway (PC)](https://honestvalueradar.com/offers/gp_3321/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
+- **[Mark of the Deep (Mobile) Giveaway (Epic Games Store, iOS, Android)](https://honestvalueradar.com/offers/gp_3924/)** `VERIFIED DEAL` — 100% free Epic Games Store, iOS, Android offer verified on Dec 31, 2026 · 23:10 UTC. Direct official claim link with zero pop-ups.
+- **[PAYDAY 3 (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3923/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Dec 31, 2026 · 23:10 UTC. Direct official claim link with zero pop-ups.
 - **[iReaShare Data Wipe 2.0.32 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_b516a529c3e6/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 31, 2026 · 13:54 UTC. Direct official claim link with zero pop-ups.
 - **[Chop Shop Playtest (Steam) Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3486/)** `VERIFIED DEAL` — 100% free PC, Steam offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
 - **[iDealshare VideoGo (Win&Mac) 6.8.2 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_48f9fcbb2ac6/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
 - **[KARDS Special Bundle Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3489/)** `VERIFIED DEAL` — 100% free PC offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
 - **[MobiKin Backup Manager for Android 3.0.15 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_e8be212627e8/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
 - **[Turbo Play 3.1014 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_3e82a1bd210c/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
-- **[Anna's Quest (GOG) Giveaway (PC, GOG)](https://honestvalueradar.com/offers/gp_3921/)** `VERIFIED DEAL` — 100% free PC, GOG offer verified on Dec 30, 2026 · 23:16 UTC. Direct official claim link with zero pop-ups.
-- **[Another Crab's Treasure (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3922/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Dec 30, 2026 · 23:16 UTC. Direct official claim link with zero pop-ups.
-- **[Another Crabs Treasure (Epic Games Store)](https://honestvalueradar.com/offers/cs_rnwch87dyfqemgqt/)** `VERIFIED DEAL` — Verified 100% OFF offer on Epic Games Store. Checked automatically on Dec 30, 2026 · 23:16 UTC.
-- **[Tunes 5 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_dd6d71a480d8/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 30, 2026 · 13:40 UTC. Direct official claim link with zero pop-ups.
-- **[Deadswitch Combat: Weapons Skins Steam Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3488/)** `VERIFIED DEAL` — 100% free PC, Steam offer verified on Dec 29, 2026 · 23:50 UTC. Direct official claim link with zero pop-ups.
-- **[Blade and Soul NEO Anniversary Weapon Skin Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3508/)** `VERIFIED DEAL` — 100% free PC offer verified on Dec 29, 2026 · 23:05 UTC. Direct official claim link with zero pop-ups.
-- **[007 First Light: Ops Radiant Outfit Key Giveaway (PC, Playstation 5, Xbox Series X|S, Nintendo Switch)](https://honestvalueradar.com/offers/gp_3656/)** `VERIFIED DEAL` — 100% free PC, Playstation 5, Xbox Series X|S, Nintendo Switch offer verified on Dec 29, 2026 · 22:57 UTC. Direct official claim link with zero pop-ups.
-- **[Arknights: Endfield Gift Pack Key Giveaway (PC, Playstation 5, Android, iOS)](https://honestvalueradar.com/offers/gp_3592/)** `VERIFIED DEAL` — 100% free PC, Playstation 5, Android, iOS offer verified on Dec 29, 2026 · 22:57 UTC. Direct official claim link with zero pop-ups.
-- **[Battle Ram (IndieGala) Giveaway (PC, DRM-Free)](https://honestvalueradar.com/offers/gp_3324/)** `100% FREE` — 100% free PC, DRM-Free offer verified on Dec 29, 2026 · 22:57 UTC. Direct official claim link with zero pop-ups.
 
 ## Verified AI & SaaS Deals
 
