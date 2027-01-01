@@ -1,6 +1,6 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2027-01-01 07:11 UTC` • Active deals: **46**
+> **Auto-updated English Radar** • Last verified: `2027-01-01 19:59 UTC` • Active deals: **46**
 
 Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
 
@@ -19,6 +19,9 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 
 ## 100% Free Courses & Certifications
 
+- **[103 English Idioms in Pictures: Meaning, Examples & Quizzes (Udemy)](https://honestvalueradar.com/offers/crs_cour_8b589853abc4/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Jan 01, 2027 · 14:30 UTC. Direct official claim link with zero pop-ups.
+- **[AB-730 ─ Practice Test: 1500 Certified Exam Questions (Udemy)](https://honestvalueradar.com/offers/crs_cour_9555a09cac63/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Jan 01, 2027 · 14:30 UTC. Direct official claim link with zero pop-ups.
+- **[Hugging Face Transformers Interview Questions: 6 Tests (Udemy)](https://honestvalueradar.com/offers/crs_cour_a981f3fb329e/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Jan 01, 2027 · 14:30 UTC. Direct official claim link with zero pop-ups.
 - **[CompTIA Security+ (SY0-801) Practice Exams: 150 Questions (Udemy)](https://honestvalueradar.com/offers/crs_cour_1cb42118ab27/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 31, 2026 · 13:54 UTC. Direct official claim link with zero pop-ups.
 - **[People Analytics no RH: Decisões Baseadas em Dados (Udemy)](https://honestvalueradar.com/offers/crs_cour_716299186871/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 31, 2026 · 13:54 UTC. Direct official claim link with zero pop-ups.
 - **[Apprenez le chinois mandarin avec des dialogues réels (Udemy)](https://honestvalueradar.com/offers/crs_cour_7e53e1dcc18d/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 30, 2026 · 13:40 UTC. Direct official claim link with zero pop-ups.
@@ -31,12 +34,10 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 - **[Scikit-learn Interview Questions: 6 Practice Tests (Udemy)](https://honestvalueradar.com/offers/crs_cour_9aa694efe364/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 30, 2026 · 04:55 UTC. Direct official claim link with zero pop-ups.
 - **[Biais et équité en IA générative: mesurer et corriger (Udemy)](https://honestvalueradar.com/offers/crs_cour_152080c33613/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 29, 2026 · 23:50 UTC. Direct official claim link with zero pop-ups.
 - **[AAIA Advanced in AI Audit: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_3287bb55d1ec/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 29, 2026 · 22:19 UTC. Direct official claim link with zero pop-ups.
-- **[AIGP AI Governance Professional: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_e0e413a200e4/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 29, 2026 · 22:19 UTC. Direct official claim link with zero pop-ups.
-- **[CCSP Cloud Security Professional: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_acb0e4c0e32a/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 29, 2026 · 22:19 UTC. Direct official claim link with zero pop-ups.
-- **[CompTIA SecAI+ CY0-001 AI Security: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_06832b968ecf/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 29, 2026 · 22:19 UTC. Direct official claim link with zero pop-ups.
 
 ## Limited-Time Free Games
 
+- **[HT Work Focus 26.10.31 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_b8d9476e66a5/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Jan 01, 2027 · 14:30 UTC. Direct official claim link with zero pop-ups.
 - **[Arena Breakout: Infinite Koen Pack Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3145/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
 - **[Dominion Synergy Gift Pack Key Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3373/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
 - **[GigaBash (Stove) Giveaway (PC)](https://honestvalueradar.com/offers/gp_3446/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
@@ -51,7 +52,6 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 - **[iDealshare VideoGo (Win&Mac) 6.8.2 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_48f9fcbb2ac6/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
 - **[KARDS Special Bundle Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3489/)** `VERIFIED DEAL` — 100% free PC offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
 - **[MobiKin Backup Manager for Android 3.0.15 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_e8be212627e8/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
-- **[Turbo Play 3.1014 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_3e82a1bd210c/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
 
 ## Verified AI & SaaS Deals
 
