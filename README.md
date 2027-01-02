@@ -1,6 +1,6 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2027-01-02 06:43 UTC` • Active deals: **46**
+> **Auto-updated English Radar** • Last verified: `2027-01-02 18:32 UTC` • Active deals: **46**
 
 Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
 
@@ -19,6 +19,7 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 
 ## 100% Free Courses & Certifications
 
+- **[Gestion des risques énergie: la méthode en six étapes (Udemy)](https://honestvalueradar.com/offers/crs_cour_1f40a006a838/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Jan 02, 2027 · 13:00 UTC. Direct official claim link with zero pop-ups.
 - **[SC-200 ─ Practice Test: 1500 Certified Exam Questions (Udemy)](https://honestvalueradar.com/offers/crs_cour_142ce5e3aa2c/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Jan 02, 2027 · 04:50 UTC. Direct official claim link with zero pop-ups.
 - **[PMI-PMOCP Fast Track: PMO Exam Decisions, Keywords, Traps (Udemy)](https://honestvalueradar.com/offers/crs_cour_97444b9b850e/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Jan 01, 2027 · 23:15 UTC. Direct official claim link with zero pop-ups.
 - **[103 English Idioms in Pictures: Meaning, Examples & Quizzes (Udemy)](https://honestvalueradar.com/offers/crs_cour_8b589853abc4/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Jan 01, 2027 · 14:30 UTC. Direct official claim link with zero pop-ups.
@@ -33,10 +34,10 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 - **[PMI-PMOCP Fast Track: PMO Exam Decisions, Keywords, Traps (Udemy)](https://honestvalueradar.com/offers/crs_cour_11439ec22290/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 30, 2026 · 13:40 UTC. Direct official claim link with zero pop-ups.
 - **[SnowPro GenAI GES-C03 Certification | 600+ Practice Question (Udemy)](https://honestvalueradar.com/offers/crs_cour_ba09aeca36be/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 30, 2026 · 13:40 UTC. Direct official claim link with zero pop-ups.
 - **[Hugging Face Transformers Interview Questions: 6 Tests (Udemy)](https://honestvalueradar.com/offers/crs_cour_829077b477d1/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 30, 2026 · 04:55 UTC. Direct official claim link with zero pop-ups.
-- **[Scikit-learn Interview Questions: 6 Practice Tests (Udemy)](https://honestvalueradar.com/offers/crs_cour_9aa694efe364/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 30, 2026 · 04:55 UTC. Direct official claim link with zero pop-ups.
 
 ## Limited-Time Free Games
 
+- **[PC Alarm Clock 5.0.0.12 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_a6d7d4060937/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Jan 02, 2027 · 13:00 UTC. Direct official claim link with zero pop-ups.
 - **[3on3 FreeStyle: Beginner's Starter Kit (Steam) Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3086/)** `100% FREE` — 100% free PC, Steam offer verified on Jan 02, 2027 · 04:50 UTC. Direct official claim link with zero pop-ups.
 - **[DungeonLoot: Open Beta Has Arrived! (PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S, Nintendo Switch, Android, iOS)](https://honestvalueradar.com/offers/gp_3293/)** `VERIFIED DEAL` — 100% free PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S, Nintendo Switch, Android, iOS offer verified on Jan 02, 2027 · 04:50 UTC. Direct official claim link with zero pop-ups.
 - **[Magic: The Gathering Arena Sliver Overlord Sleeve Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3144/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 02, 2027 · 04:50 UTC. Direct official claim link with zero pop-ups.
@@ -51,7 +52,6 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 - **[Untrusted 10K Credits Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3475/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
 - **[Vampire Master Gift Pack Codes Giveaway (PC)](https://honestvalueradar.com/offers/gp_3321/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
 - **[Mark of the Deep (Mobile) Giveaway (Epic Games Store, iOS, Android)](https://honestvalueradar.com/offers/gp_3924/)** `VERIFIED DEAL` — 100% free Epic Games Store, iOS, Android offer verified on Dec 31, 2026 · 23:10 UTC. Direct official claim link with zero pop-ups.
-- **[PAYDAY 3 (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3923/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Dec 31, 2026 · 23:10 UTC. Direct official claim link with zero pop-ups.
 
 ## Verified AI & SaaS Deals
 
