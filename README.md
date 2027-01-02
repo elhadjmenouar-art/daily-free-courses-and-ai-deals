@@ -1,6 +1,6 @@
 # Daily Free Courses, Free Games & Verified AI Deals
 
-> **Auto-updated English Radar** • Last verified: `2027-01-01 19:59 UTC` • Active deals: **46**
+> **Auto-updated English Radar** • Last verified: `2027-01-02 06:43 UTC` • Active deals: **46**
 
 Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.com/)** | Source: **[HonestValueRadar.com](https://honestvalueradar.com/)**
 
@@ -19,6 +19,8 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 
 ## 100% Free Courses & Certifications
 
+- **[SC-200 ─ Practice Test: 1500 Certified Exam Questions (Udemy)](https://honestvalueradar.com/offers/crs_cour_142ce5e3aa2c/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Jan 02, 2027 · 04:50 UTC. Direct official claim link with zero pop-ups.
+- **[PMI-PMOCP Fast Track: PMO Exam Decisions, Keywords, Traps (Udemy)](https://honestvalueradar.com/offers/crs_cour_97444b9b850e/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Jan 01, 2027 · 23:15 UTC. Direct official claim link with zero pop-ups.
 - **[103 English Idioms in Pictures: Meaning, Examples & Quizzes (Udemy)](https://honestvalueradar.com/offers/crs_cour_8b589853abc4/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Jan 01, 2027 · 14:30 UTC. Direct official claim link with zero pop-ups.
 - **[AB-730 ─ Practice Test: 1500 Certified Exam Questions (Udemy)](https://honestvalueradar.com/offers/crs_cour_9555a09cac63/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Jan 01, 2027 · 14:30 UTC. Direct official claim link with zero pop-ups.
 - **[Hugging Face Transformers Interview Questions: 6 Tests (Udemy)](https://honestvalueradar.com/offers/crs_cour_a981f3fb329e/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Jan 01, 2027 · 14:30 UTC. Direct official claim link with zero pop-ups.
@@ -32,11 +34,14 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 - **[SnowPro GenAI GES-C03 Certification | 600+ Practice Question (Udemy)](https://honestvalueradar.com/offers/crs_cour_ba09aeca36be/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 30, 2026 · 13:40 UTC. Direct official claim link with zero pop-ups.
 - **[Hugging Face Transformers Interview Questions: 6 Tests (Udemy)](https://honestvalueradar.com/offers/crs_cour_829077b477d1/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 30, 2026 · 04:55 UTC. Direct official claim link with zero pop-ups.
 - **[Scikit-learn Interview Questions: 6 Practice Tests (Udemy)](https://honestvalueradar.com/offers/crs_cour_9aa694efe364/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 30, 2026 · 04:55 UTC. Direct official claim link with zero pop-ups.
-- **[Biais et équité en IA générative: mesurer et corriger (Udemy)](https://honestvalueradar.com/offers/crs_cour_152080c33613/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 29, 2026 · 23:50 UTC. Direct official claim link with zero pop-ups.
-- **[AAIA Advanced in AI Audit: Exam Skills Explained (Udemy)](https://honestvalueradar.com/offers/crs_cour_3287bb55d1ec/)** `VERIFIED DEAL` — 100% free Udemy offer verified on Dec 29, 2026 · 22:19 UTC. Direct official claim link with zero pop-ups.
 
 ## Limited-Time Free Games
 
+- **[3on3 FreeStyle: Beginner's Starter Kit (Steam) Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3086/)** `100% FREE` — 100% free PC, Steam offer verified on Jan 02, 2027 · 04:50 UTC. Direct official claim link with zero pop-ups.
+- **[DungeonLoot: Open Beta Has Arrived! (PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S, Nintendo Switch, Android, iOS)](https://honestvalueradar.com/offers/gp_3293/)** `VERIFIED DEAL` — 100% free PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S, Nintendo Switch, Android, iOS offer verified on Jan 02, 2027 · 04:50 UTC. Direct official claim link with zero pop-ups.
+- **[Magic: The Gathering Arena Sliver Overlord Sleeve Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3144/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 02, 2027 · 04:50 UTC. Direct official claim link with zero pop-ups.
+- **[ScreenPlay CCG: Box Office Bundle Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3112/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 02, 2027 · 04:50 UTC. Direct official claim link with zero pop-ups.
+- **[Sharknado VR (Rift) Giveaway (VR)](https://honestvalueradar.com/offers/gp_3251/)** `VERIFIED DEAL` — 100% free VR offer verified on Jan 02, 2027 · 04:50 UTC. Direct official claim link with zero pop-ups.
 - **[HT Work Focus 26.10.31 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_b8d9476e66a5/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Jan 01, 2027 · 14:30 UTC. Direct official claim link with zero pop-ups.
 - **[Arena Breakout: Infinite Koen Pack Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3145/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
 - **[Dominion Synergy Gift Pack Key Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3373/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
@@ -47,11 +52,6 @@ Browse the live web hub: **[Evergreen Deals Hub](https://deals.honestvalueradar.
 - **[Vampire Master Gift Pack Codes Giveaway (PC)](https://honestvalueradar.com/offers/gp_3321/)** `VERIFIED DEAL` — 100% free PC offer verified on Jan 01, 2027 · 05:21 UTC. Direct official claim link with zero pop-ups.
 - **[Mark of the Deep (Mobile) Giveaway (Epic Games Store, iOS, Android)](https://honestvalueradar.com/offers/gp_3924/)** `VERIFIED DEAL` — 100% free Epic Games Store, iOS, Android offer verified on Dec 31, 2026 · 23:10 UTC. Direct official claim link with zero pop-ups.
 - **[PAYDAY 3 (Epic Games) Giveaway (PC, Epic Games Store)](https://honestvalueradar.com/offers/gp_3923/)** `VERIFIED DEAL` — 100% free PC, Epic Games Store offer verified on Dec 31, 2026 · 23:10 UTC. Direct official claim link with zero pop-ups.
-- **[iReaShare Data Wipe 2.0.32 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_b516a529c3e6/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 31, 2026 · 13:54 UTC. Direct official claim link with zero pop-ups.
-- **[Chop Shop Playtest (Steam) Key Giveaway (PC, Steam)](https://honestvalueradar.com/offers/gp_3486/)** `VERIFIED DEAL` — 100% free PC, Steam offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
-- **[iDealshare VideoGo (Win&Mac) 6.8.2 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_48f9fcbb2ac6/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
-- **[KARDS Special Bundle Key Giveaway (PC)](https://honestvalueradar.com/offers/gp_3489/)** `VERIFIED DEAL` — 100% free PC offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
-- **[MobiKin Backup Manager for Android 3.0.15 (Giveaway of the Day)](https://honestvalueradar.com/offers/sw_give_e8be212627e8/)** `VERIFIED DEAL` — 100% free Giveaway of the Day offer verified on Dec 31, 2026 · 00:33 UTC. Direct official claim link with zero pop-ups.
 
 ## Verified AI & SaaS Deals
 
